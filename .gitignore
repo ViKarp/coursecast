@@ -1,0 +1,40 @@
+# Личные заметки, неопубликованные материалы и локальные настройки
+.local/
+private/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets.*
+.auth/
+storageState*.json
+.codex/
+.idea/
+.vscode/
+.DS_Store
+
+# Прогоны, снимки экрана, модели и сгенерированные курсы
+artifacts/
+runs/
+recordings/
+screenshots/
+models/
+*.safetensors
+*.gguf
+*.log
+*.sqlite*
+
+# Окружение и сборка
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+node_modules/
+dist/
+build/
